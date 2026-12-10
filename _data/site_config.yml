@@ -23,8 +23,8 @@ config_form_library_src: https://open-sdg.org/open-sdg-config-form/2.4.1/bundle.
 cookie_consent_form:
   enabled: false
 country:
-  name: Australia
-  adjective: Australian
+  name: Guiné-Bissau
+  adjective: Bissau-guineense
 create_goals:
   previous_next_links: false
   goals: []
@@ -56,9 +56,9 @@ disclaimer:
   message: ''
   hidden: false
 email_contacts:
-  questions: test@example.com
-  suggestions: test@example.com
-  functional: test@example.com
+  questions: inegb@gmail.com
+  suggestions: inegb@gmail.com
+  functional: inegb@gmail.com
 empty_metadata_placeholder: ''
 empty_metadata_placeholder_sources: ''
 environment: staging
